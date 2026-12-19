@@ -101,10 +101,18 @@ Mach daraus zwei Spiele: **Duplizieren** auf der Star-Citizen-Karte erstellt ein
 
 ## Die Seite Telemetrie zeigt nicht „Verbunden“.
 
+Zuerst: Ist das Modul **Telemetrie** unter **Einstellungen → Module** an?
+
+**Star Citizen 5.0 und neuer:**
+
+- Ist im Spiel unter **Optionen → Comms, FOIP, VR & Head Tracking** die Option **Game Telemetry** auf **Yes**?
+- Seit 5.0 verlangt das Spiel eine **Passphrase**, und die App kann sie bis einschließlich 26.12.7 noch nicht mitschicken. Bis zu einem Update bleibt die Telemetrie mit 5.0 deshalb leer – an deiner Einrichtung liegt das nicht. Siehe [Ab Star Citizen 5.0](star-citizen.md#ab-star-citizen-50-schalter-im-spielmenü-und-passphrase).
+
+**Star Citizen 4.x:**
+
 - Steht die Zeile aus **Einstellungen → Telemetrie** in der `user.cfg` des Spiels, das du startest (LIVE oder PTU)?
 - Hast du das Spiel **nach** dem Eintragen neu gestartet? Es liest die `user.cfg` nur beim Start.
 - Bist du schon **im Universum**? Im Menü sendet das Spiel nichts.
-- Ist das Modul **Telemetrie** unter **Einstellungen → Module** an?
 
 ## Warum zeigt eine Spielsitzung keinen Heartbeat und keinen Telemetrie-Frame?
 
