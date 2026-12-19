@@ -106,7 +106,8 @@ Zuerst: Ist das Modul **Telemetrie** unter **Einstellungen → Module** an?
 **Star Citizen 5.0 und neuer:**
 
 - Ist im Spiel unter **Optionen → Comms, FOIP, VR & Head Tracking** die Option **Game Telemetry** auf **Yes**?
-- Seit 5.0 verlangt das Spiel eine **Passphrase**, und die App kann sie bis einschließlich 26.12.7 noch nicht mitschicken. Bis zu einem Update bleibt die Telemetrie mit 5.0 deshalb leer – an deiner Einrichtung liegt das nicht. Siehe [Ab Star Citizen 5.0](star-citizen.md#ab-star-citizen-50-schalter-im-spielmenü-und-passphrase).
+- Hast du mindestens Version **26.12.8**? Ältere Versionen schicken die **Passphrase** nicht mit, die das Spiel seit 5.0 verlangt.
+- Zeigt die Seite **Telemetrie** „Passphrase abgewiesen“? Kopiere die **Game Telemetry Passphrase** im Spiel und füge sie unter **Einstellungen → Telemetrie** ein. Siehe [Ab Star Citizen 5.0](star-citizen.md#ab-star-citizen-50-schalter-im-spielmenü-und-passphrase).
 
 **Star Citizen 4.x:**
 
@@ -136,7 +137,7 @@ Schließ die App und kopier den Datenordner – das ist alles. Oder nutze **Teil
 
 ## Verändert oder liest die App das Spiel selbst?
 
-Nein. Sie schaut nur auf Pixel deines Bildschirms, auf Log-Dateien, die das Spiel schreibt, und – mit eingeschaltetem Modul Telemetrie – auf das, was Star Citizen Programmen auf diesem PC sagt. Sie greift nicht auf den Speicher des Spiels zu und schickt keine Eingaben an das Spiel, außer mit [Anti-AFK](anti-afk.md). Die einzige Datei des Spiels, die sie je schreibt, ist eine Zeile in der `user.cfg` von Star Citizen, nachdem du zugestimmt hast. Mehr: [Datenschutz und Sicherheit](datenschutz.md).
+Nein. Sie schaut nur auf Pixel deines Bildschirms, auf Log-Dateien, die das Spiel schreibt, und – mit eingeschaltetem Modul Telemetrie – auf das, was Star Citizen Programmen auf diesem PC sagt. Sie greift nicht auf den Speicher des Spiels zu und schickt keine Eingaben an das Spiel, außer mit [Anti-AFK](anti-afk.md). Die einzige Datei des Spiels, die sie je schreibt, ist eine Zeile in der `user.cfg` von Star Citizen, nachdem du zugestimmt hast. Für die Telemetrie von Star Citizen 5.0 liest sie außerdem die Passphrase aus deinem Spielprofil, schreibt diese Datei aber nie. Mehr: [Datenschutz und Sicherheit](datenschutz.md).
 
 ## Die App findet keine Updates.
 
