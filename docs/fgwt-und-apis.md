@@ -46,7 +46,7 @@ Die Spielereignisse sind auch die Grundlage dafür, dass andere Mitglieder dich 
 
 **Heartbeat:** ein regelmäßiges Lebenszeichen an FGWT, solange du spielst. Das Intervall erscheint mit *Erweiterte Einstellungen zeigen*. Ein fälliger Heartbeat wartet, solange Telemetrie-Frames für denselben Spiellauf gehen.
 
-**Telemetrie an FGWT senden:** schickt Frames aus dem Modul Telemetrie. Mit *Erweiterte Einstellungen zeigen* wählst du:
+**Telemetrie an FGWT senden:** schickt Frames aus dem Modul Telemetrie – alles, was das Spiel sendet, außer der Passphrase. Mit Star Citizen 5.0 (ab App-Version 26.12.8) sind das auch die neuen Teile des Spiels, z. B. Spielzustand, Schiffszustand, Quantum-Sprung, Ort, Verträge, CrimeStat und dein Spielername, sofern das Spiel sie sendet, sowie mit *Game Telemetry Debug Info* Leistungswerte und die Shard-Kennung. Mit *Erweiterte Einstellungen zeigen* wählst du:
 
 | Einstellung | Möglichkeiten |
 |---|---|

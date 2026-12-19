@@ -95,7 +95,7 @@ Für Star Citizen: Das Spiel mit seiner `StarCitizen.exe` einrichten. Dann ersch
 | Betriebssystem | Windows 10 oder 11, 64 Bit |
 | Laufzeit | [Microsoft Visual C++ 2015–2022 Redistributable (x64)](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) für die PaddleOCR-Erkennung. Eine .NET-Installation ist nicht nötig. |
 | Optional | Ein Windows-OCR-Sprachpaket, wenn du Windows OCR statt PaddleOCR nutzen willst |
-| Star Citizen | Für die Star-Citizen-Module; für Telemetrie eine Zeile in der `user.cfg`, die die App auf Wunsch einträgt |
+| Star Citizen | Für die Star-Citizen-Module. Telemetrie: ab 5.0 der Schalter *Game Telemetry* im Spielmenü (die nötige Passphrase liest die App ab 26.12.8 selbst, siehe [Star Citizen](docs/star-citizen.md#ab-star-citizen-50-schalter-im-spielmenü-und-passphrase)); bis 4.x eine Zeile in der `user.cfg`, die die App auf Wunsch einträgt |
 | FGWT | Ein FGWT-Konto und -Token, wenn du Daten an FGWT senden oder Org live nutzen willst |
 
 Ein Linux-Build ist in Arbeit, aber noch nicht Teil der Releases.

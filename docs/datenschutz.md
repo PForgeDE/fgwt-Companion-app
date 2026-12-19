@@ -18,6 +18,7 @@ Das Lesen pausiert, solange weder eines deiner Spiele noch die App selbst im Vor
 
 - Ihre eigenen Daten in `%APPDATA%\FgwtCompanion` (bzw. den mit `--data` gewählten Ordner).
 - **Die einzige Datei des Spiels**, die sie je schreibt, ist die `user.cfg` von Star Citizen: eine Zeile für die Telemetrie, und nur, nachdem du auf **In user.cfg eintragen** geklickt und bestätigt hast.
+- Für die Telemetrie von Star Citizen 5.0 **liest** sie die Passphrase aus deinem Spielprofil (`user\client\0\Profiles\default\attributes.xml` neben der `Game.log`); diese Datei schreibt sie nie. Eine Passphrase, die du selbst einfügst, speichert sie verschlüsselt im eigenen Datenordner. Die Passphrase steht nie im App-Log oder in Aufnahmen und geht an niemanden.
 - Den Start mit Windows, wenn du ihn einschaltest.
 
 ## Eingaben an das Spiel

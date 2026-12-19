@@ -109,6 +109,20 @@ Star Citizen kann Programmen auf deinem PC sagen, wie es dir und deinem Schiff g
    **In user.cfg eintragen** und bestätigen, oder die Zeile kopieren und selbst eintragen. Eine andere Zeile verändert die App nie.
 3. Das Spiel starten oder neu starten – es liest die `user.cfg` nur beim Start. Sobald du im Universum bist, zeigt die Seite **Telemetrie** „Verbunden“ und was das Spiel sendet.
 
+### Ab Star Citizen 5.0: Schalter im Spielmenü und Passphrase
+
+Seit 5.0 (LIVE seit 19. Dezember 2026) schaltest du die Telemetrie **im Spiel** ein, nicht mehr über die `user.cfg`:
+
+1. Im Spiel **Optionen → Comms, FOIP, VR & Head Tracking** öffnen und ganz nach unten scrollen.
+2. **Game Telemetry** auf **Yes** stellen. **Local Services Access** bleibt auf **Local Only** – dann kommen nur Programme auf deinem eigenen PC heran. *Game Telemetry Actions* braucht die App nicht; sie löst nie etwas im Spiel aus.
+3. Darunter steht die **Game Telemetry Passphrase**. Jedes Programm muss sie mitschicken, sonst weist das Spiel es ab. Das Spiel legt sie beim ersten Einschalten selbst an und speichert sie in deinem Spielprofil. **Regenerate** erzeugt eine neue; verbundene Programme fliegen dann raus und brauchen die neue.
+
+**In der App musst du dafür nichts tun** (ab Version 26.12.8): Sie liest die Passphrase bei jeder Verbindung selbst aus deinem Spielprofil – auch nach **Regenerate**; dann verbindet sie sich nach ein, zwei Sekunden von selbst wieder. Unter **Einstellungen → Telemetrie** siehst du die Schritte im Spielmenü und woher die Passphrase kommt. Liegt dein Profil woanders oder zeigt die Seite **Telemetrie** „Passphrase abgewiesen“, kopiere die Passphrase im Spiel und füge sie dort ein; eine eingefügte geht dem Profil vor, bis du sie entfernst. Die App liest das Profil nur, schreibt es nie, und gibt die Passphrase nirgends weiter – nicht ins App-Log, nicht in Aufnahmen, nicht an FGWT oder einen KI-Assistenten.
+
+> **Ältere Versionen:** Bis einschließlich 26.12.7 schickt die App die Passphrase nicht mit; mit Star Citizen 5.0 zeigt die Seite **Telemetrie** dort keine Daten. Aktualisiere die App.
+
+Gib die Passphrase nicht weiter und zeig sie nicht im Stream: Wer sie hat und deinen PC erreicht, kann deine Spieldaten lesen und – mit *Game Telemetry Actions* – Aktionen im Spiel auslösen.
+
 Unter **Einstellungen → Telemetrie → Wie oft** stellst du ein, wie oft pro Sekunde die App dem Strom folgt (1–10, Standard 4).
 
 ### Die Seite Telemetrie
